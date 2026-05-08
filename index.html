@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>Color Picker</title>
+</head>
+<body>
+    <main>
+        <form id="form-data">
+            <label for="color-wheel"></label>
+            <input type="color" id="color-wheel" name="colorWheel" />
+
+            <label for="color-scheme"></label>
+            <select name="colorScheme" id="color-scheme">
+                <option value="monochrome">Monochrome</option>
+                <option value="monochrome-dark">Monochrome-dark</option>
+                <option value="monochrome-light">Monochrome-light</option>
+                <option value="analogic">Analogic</option>
+                <option value="complement">Complement</option>
+                <option value="analogic-complement">Analogic-complement</option>
+                <option value="triad">Triad</option>
+            </select>
+
+            <button>Get color scheme</button>
+        </form>
+
+        <section class="colors">
+            <div id="first-color"></div>
+            <div id="second-color"></div>
+            <div id="third-color"></div>
+            <div id="fourth-color"></div>
+            <div id="fifth-color"></div>
+        </section>
+
+        <section class="color-codes">
+
+        </section>
+    </main>
+    <script src="index.js"></script>
+</body>
+</html>

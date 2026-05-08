@@ -1,0 +1,19 @@
+#form-data {
+    background-color: white;
+    display: flex;
+    border: 1px solid black;
+    height: 90px;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.colors {
+    display: flex;
+    
+}
+.colors div {
+    height: 600px;
+    width: 100px;
+
+}
