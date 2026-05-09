@@ -1,12 +1,25 @@
+* {
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
 #form-data {
     background-color: white;
     display: flex;
-    border: 1px solid black;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.05) 0px 4px 6px -2px;
     height: 90px;
     justify-content: center;
     align-items: center;
+    gap: 10px;
     
 }
+
+
 
 .colors {
     display: flex;
@@ -14,6 +27,63 @@
 }
 .colors div {
     height: 600px;
-    width: 100px;
+    width: 100%;
 
+}
+
+.color-codes {
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+    font-size: 1rem;
+}
+
+.color-codes p {
+    margin-bottom: 0;
+    font-weight: 400;
+}
+
+
+
+#color-wheel {
+    border: none;
+    cursor: pointer;
+    height: 40px;
+}
+
+#color-scheme {
+    width: 220px;
+
+    border: 1px solid #D1D5DB;
+    border-radius: 6px;
+
+    font-size: 1rem;
+    padding: 10px;
+
+    cursor: pointer;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+
+    background-image: url('icon.png');
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    
+    
+}
+
+option {
+    padding: 10px;
+}
+
+
+
+button {
+    font-size: 0.75rem;
+    font-weight: 400;
+    padding: 12px;
+    background: none;
+    border: 1px solid #D1D5DB;
+    cursor: pointer;
+    border-radius: 6px;
 }
